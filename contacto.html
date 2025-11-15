@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ficha personal - Contacto</title>
+    <link rel="stylesheet" href="estilo.css" />
+    <script src="scripts.js" defer></script>
+  </head>
+  <body class="contact">
+    <header class="site-header">
+      <div class="header-text">
+        <h1>Ficha Personal</h1>
+        <p>Perfil de Estudiante</p>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Cambiar modo">Modo oscuro</button>
+    </header>
+
+    <main class="contact-main">
+      <section class="profile-card contact-profile">
+        <img src="img/Yo1.jpg" alt="Foto de perfil" class="profile-photo" />
+        <div class="profile-info">
+          <h2>Maria Pia Rossano</h2>
+        </div>
+      </section>
+
+      <nav class="quick-nav">
+        <a class="pill" href="index.html">Home</a>
+        <a
+          class="pill"
+          href="https://pia-rossano.github.io/LocalComercialconPromociones/"
+          target="_blank"
+          rel="noreferrer"
+          >Local Com</a
+        >
+        <a class="pill" href="https://pia-rossano.github.io/FanPageBien/" target="_blank" rel="noreferrer"
+          >Fan Page</a
+        >
+        <a class="pill active" href="contacto.html">Contacto</a>
+      </nav>
+
+      <section class="contact-card contact-panel">
+        <h2>Contacto</h2>
+        <form id="contact-form" novalidate>
+          <label>
+            Nombre completo
+            <input type="text" name="nombre" />
+            <span class="error" data-error="nombre"></span>
+          </label>
+
+          <label>
+            Correo electronico
+            <input type="email" name="email"  />
+            <span class="error" data-error="email"></span>
+          </label>
+
+          <label>
+            Comentarios
+            <textarea name="mensaje" rows="4"></textarea>
+            <span class="error" data-error="mensaje"></span>
+          </label>
+
+          <div class="button-row center">
+            <button type="submit" class="btn">Enviar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Todos los derechos reservados</p>
+      <a class="repo-btn" href="https://github.com/tu-repo" target="_blank" rel="noreferrer">Repositorio</a>
+    </footer>
+  </body>
+</html>
+
